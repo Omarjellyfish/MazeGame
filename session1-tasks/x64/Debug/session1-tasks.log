@@ -1,0 +1,19 @@
+﻿  main.cpp
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(90,61): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(90,61): warning C4244:         with
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(90,61): warning C4244:         [
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(90,61): warning C4244:             T=float
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(90,61): warning C4244:         ]
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(90,50): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(90,50): warning C4244:         with
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(90,50): warning C4244:         [
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(90,50): warning C4244:             T=float
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(90,50): warning C4244:         ]
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(91,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(91,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(108,69): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(108,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(110,68): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+F:\ITI\SFMLMaze\FINALPROJECT2\main.cpp(110,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  LINK : F:\ITI\SFMLMaze\FINALPROJECT2\x64\Debug\session1-tasks.exe not found or not built by the last incremental link; performing full link
+  session1-tasks.vcxproj -> F:\ITI\SFMLMaze\FINALPROJECT2\x64\Debug\session1-tasks.exe
